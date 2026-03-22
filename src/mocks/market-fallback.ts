@@ -1,0 +1,246 @@
+import type { CoinMarket } from "@/src/services/crypto/types";
+
+const fallbackTimestamp = "2026-03-21T22:40:00.000Z";
+
+export const fallbackMarkets: CoinMarket[] = [
+  {
+    id: "bitcoin",
+    symbol: "BTC",
+    name: "Bitcoin",
+    image:
+      "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+    currentPrice: 70345,
+    marketCap: 1407299285769,
+    marketCapRank: 1,
+    totalVolume: 20072345176,
+    priceChange24h: -0.48332,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "ethereum",
+    symbol: "ETH",
+    name: "Ethereum",
+    image:
+      "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+    currentPrice: 2151.93,
+    marketCap: 259777824901,
+    marketCapRank: 2,
+    totalVolume: 7296837579,
+    priceChange24h: -0.10682,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "ripple",
+    symbol: "XRP",
+    name: "XRP",
+    image:
+      "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
+    currentPrice: 1.44,
+    marketCap: 88355980581,
+    marketCapRank: 4,
+    totalVolume: 1056197409,
+    priceChange24h: -0.47186,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "solana",
+    symbol: "SOL",
+    name: "Solana",
+    image:
+      "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+    currentPrice: 89.96,
+    marketCap: 51420614063,
+    marketCapRank: 7,
+    totalVolume: 1582631032,
+    priceChange24h: 0.09517,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "dogecoin",
+    symbol: "DOGE",
+    name: "Dogecoin",
+    image:
+      "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
+    currentPrice: 0.094122,
+    marketCap: 14448970894,
+    marketCapRank: 10,
+    totalVolume: 406005636,
+    priceChange24h: -0.33646,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "cardano",
+    symbol: "ADA",
+    name: "Cardano",
+    image:
+      "https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090",
+    currentPrice: 0.265263,
+    marketCap: 9774075938,
+    marketCapRank: 13,
+    totalVolume: 228855072,
+    priceChange24h: -0.51237,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "binancecoin",
+    symbol: "BNB",
+    name: "BNB",
+    image:
+      "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
+    currentPrice: 622.18,
+    marketCap: 90387000000,
+    marketCapRank: 5,
+    totalVolume: 1264200000,
+    priceChange24h: 0.824,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "tron",
+    symbol: "TRX",
+    name: "TRON",
+    image:
+      "https://coin-images.coingecko.com/coins/images/1094/large/tron-logo.png?1696502193",
+    currentPrice: 0.1228,
+    marketCap: 10731000000,
+    marketCapRank: 11,
+    totalVolume: 412340000,
+    priceChange24h: 1.144,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "chainlink",
+    symbol: "LINK",
+    name: "Chainlink",
+    image:
+      "https://coin-images.coingecko.com/coins/images/877/large/chainlink-new-logo.png?1696502009",
+    currentPrice: 15.87,
+    marketCap: 9314000000,
+    marketCapRank: 14,
+    totalVolume: 532870000,
+    priceChange24h: 2.094,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "avalanche-2",
+    symbol: "AVAX",
+    name: "Avalanche",
+    image:
+      "https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369",
+    currentPrice: 28.34,
+    marketCap: 11562000000,
+    marketCapRank: 12,
+    totalVolume: 421660000,
+    priceChange24h: -1.248,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "polkadot",
+    symbol: "DOT",
+    name: "Polkadot",
+    image:
+      "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.png?1696512008",
+    currentPrice: 5.81,
+    marketCap: 8274000000,
+    marketCapRank: 15,
+    totalVolume: 194510000,
+    priceChange24h: 0.394,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "litecoin",
+    symbol: "LTC",
+    name: "Litecoin",
+    image:
+      "https://coin-images.coingecko.com/coins/images/2/large/litecoin.png?1696501400",
+    currentPrice: 91.22,
+    marketCap: 6893000000,
+    marketCapRank: 19,
+    totalVolume: 574820000,
+    priceChange24h: -0.612,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "stellar",
+    symbol: "XLM",
+    name: "Stellar",
+    image:
+      "https://coin-images.coingecko.com/coins/images/100/large/Stellar_symbol_black_RGB.png?1696501482",
+    currentPrice: 0.1264,
+    marketCap: 3869000000,
+    marketCapRank: 29,
+    totalVolume: 132840000,
+    priceChange24h: 0.728,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "sui",
+    symbol: "SUI",
+    name: "Sui",
+    image:
+      "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1696525453",
+    currentPrice: 1.64,
+    marketCap: 5038000000,
+    marketCapRank: 22,
+    totalVolume: 296520000,
+    priceChange24h: 3.104,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "aptos",
+    symbol: "APT",
+    name: "Aptos",
+    image:
+      "https://coin-images.coingecko.com/coins/images/26455/large/aptos_round.png?1696525528",
+    currentPrice: 8.27,
+    marketCap: 4586000000,
+    marketCapRank: 24,
+    totalVolume: 228940000,
+    priceChange24h: -0.902,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "near",
+    symbol: "NEAR",
+    name: "NEAR Protocol",
+    image:
+      "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
+    currentPrice: 5.94,
+    marketCap: 6710000000,
+    marketCapRank: 20,
+    totalVolume: 209480000,
+    priceChange24h: 1.328,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "uniswap",
+    symbol: "UNI",
+    name: "Uniswap",
+    image:
+      "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-uni.png?1696512319",
+    currentPrice: 8.72,
+    marketCap: 5224000000,
+    marketCapRank: 21,
+    totalVolume: 187230000,
+    priceChange24h: 1.842,
+    lastUpdated: fallbackTimestamp,
+  },
+  {
+    id: "shiba-inu",
+    symbol: "SHIB",
+    name: "Shiba Inu",
+    image:
+      "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
+    currentPrice: 0.00001428,
+    marketCap: 8402000000,
+    marketCapRank: 16,
+    totalVolume: 336450000,
+    priceChange24h: -1.954,
+    lastUpdated: fallbackTimestamp,
+  },
+];
+
+export function getFallbackMarkets(ids: string[]) {
+  return ids
+    .map((id) => fallbackMarkets.find((coin) => coin.id === id))
+    .filter((coin): coin is CoinMarket => Boolean(coin));
+}
